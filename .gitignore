@@ -1,0 +1,20 @@
+# PowerPoint decks (master copy stays local) and Office lock files
+*.pptx
+~$*
+
+# INRIA Person dataset (download from the Hugging Face mirror marcelarosalesj/inria-person)
+Dataset/inria-person/
+
+# machine-specific settings
+.env
+.claude/
+.vscode/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+Thumbs.db
+desktop.ini
